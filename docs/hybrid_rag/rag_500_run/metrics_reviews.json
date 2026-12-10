@@ -1,0 +1,377 @@
+[
+  {
+    "id": "Q007",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 0,
+    "answer_correctness": 0,
+    "answer_relevance": 1,
+    "context_relevance": 0.3333333333333333,
+    "rationale": "The response misses Commonwealth of Australia. Evidence names the continent officially Australia, not the sovereign state’s full official name.",
+    "evidence_grades": [
+      {
+        "passage_id": "4689264:4671:5724",
+        "grade": 0
+      },
+      {
+        "passage_id": "4689264:2934:3909",
+        "grade": 0
+      },
+      {
+        "passage_id": "7722108:26893:27984",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "Q008",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 0,
+    "answer_correctness": 0,
+    "answer_relevance": 1,
+    "context_relevance": 0.6666666666666666,
+    "rationale": "The response gives New South Wales; the visible geographical definition explicitly identifies Tasmania.",
+    "evidence_grades": [
+      {
+        "passage_id": "4689096:9608:10754",
+        "grade": 0
+      },
+      {
+        "passage_id": "4689096:0:1275",
+        "grade": 1
+      },
+      {
+        "passage_id": "4689264:0:1060",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "Q009",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 0.3333333333333333,
+    "rationale": "Australia directly answers the question and is explicitly supported by the first excerpt.",
+    "evidence_grades": [
+      {
+        "passage_id": "4689264:0:1060",
+        "grade": 2
+      },
+      {
+        "passage_id": "11143803:0:1133",
+        "grade": 0
+      },
+      {
+        "passage_id": "7483925:0:537",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "Q023",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 0.6666666666666666,
+    "rationale": "Abraham Lincoln is a valid expansion of the reference Lincoln and is explicitly named as Union commander-in-chief.",
+    "evidence_grades": [
+      {
+        "passage_id": "4800105:952:2127",
+        "grade": 2
+      },
+      {
+        "passage_id": "10890860:906:2072",
+        "grade": 1
+      },
+      {
+        "passage_id": "10890860:39093:40180",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "Q024",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 0.3333333333333333,
+    "rationale": "The third excerpt explicitly dates Lincoln’s assassination to 1865.",
+    "evidence_grades": [
+      {
+        "passage_id": "4924254:30270:31098",
+        "grade": 0
+      },
+      {
+        "passage_id": "4924254:902:1786",
+        "grade": 0
+      },
+      {
+        "passage_id": "10890860:79998:80957",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "Q027",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 0.3333333333333333,
+    "rationale": "The first excerpt states Einstein’s birth year as 1879; other excerpts concern relatives.",
+    "evidence_grades": [
+      {
+        "passage_id": "736:3511:4570",
+        "grade": 2
+      },
+      {
+        "passage_id": "736:9558:10426",
+        "grade": 0
+      },
+      {
+        "passage_id": "4151146:0:1090",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "Q029",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 1.0,
+    "rationale": "Athens is explicitly supported by the second and third excerpts.",
+    "evidence_grades": [
+      {
+        "passage_id": "13517898:17284:18184",
+        "grade": 1
+      },
+      {
+        "passage_id": "308:5076:6045",
+        "grade": 2
+      },
+      {
+        "passage_id": "308:0:893",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "Q036",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 0,
+    "answer_correctness": 0,
+    "answer_relevance": 1,
+    "context_relevance": 0.6666666666666666,
+    "rationale": "Medora is not Ada Lovelace’s father. The snippets do not entail the generated relationship, and it contradicts the reference Lord Byron.",
+    "evidence_grades": [
+      {
+        "passage_id": "974:7917:8847",
+        "grade": 1
+      },
+      {
+        "passage_id": "974:8728:9726",
+        "grade": 1
+      },
+      {
+        "passage_id": "12815971:0:1044",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "Q056",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 0.5,
+    "answer_relevance": 0.5,
+    "context_relevance": 0.3333333333333333,
+    "rationale": "The phrase the former is supported by the source antecedent differential calculus, but the standalone answer does not name the requested branch.",
+    "evidence_grades": [
+      {
+        "passage_id": "5176:0:1109",
+        "grade": 2
+      },
+      {
+        "passage_id": "9092737:0:1051",
+        "grade": 0
+      },
+      {
+        "passage_id": "5176:27475:28452",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "Q058",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 0.3333333333333333,
+    "rationale": "The first excerpt explicitly says Giuseppe Peano formalized arithmetic with his axioms.",
+    "evidence_grades": [
+      {
+        "passage_id": "3118:0:1072",
+        "grade": 2
+      },
+      {
+        "passage_id": "928:24341:25472",
+        "grade": 0
+      },
+      {
+        "passage_id": "4725226:0:856",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "Q060",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 1.0,
+    "rationale": "Egypt and Babylonians conveys the two intended civilizations despite the grammatical mismatch with the reference.",
+    "evidence_grades": [
+      {
+        "passage_id": "3118:0:1072",
+        "grade": 2
+      },
+      {
+        "passage_id": "3118:1773:2836",
+        "grade": 1
+      },
+      {
+        "passage_id": "874:66608:67750",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "Q063",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 1.0,
+    "rationale": "The second excerpt directly supports growth of bacteria; the other excerpts discuss antibiotic mechanisms.",
+    "evidence_grades": [
+      {
+        "passage_id": "9028799:11792:12729",
+        "grade": 1
+      },
+      {
+        "passage_id": "1805:0:679",
+        "grade": 2
+      },
+      {
+        "passage_id": "1805:14759:15640",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "Q071",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 0.6666666666666666,
+    "rationale": "Both the first and second excerpts map ASA to aspirin; 5-ASA in the third is a different compound.",
+    "evidence_grades": [
+      {
+        "passage_id": "1525:0:906",
+        "grade": 2
+      },
+      {
+        "passage_id": "7393379:2827:3856",
+        "grade": 2
+      },
+      {
+        "passage_id": "6305297:2234:3074",
+        "grade": 0
+      }
+    ]
+  },
+  {
+    "id": "Q109",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 0.6666666666666666,
+    "rationale": "The composer is explicitly George Gershwin in the first excerpt.",
+    "evidence_grades": [
+      {
+        "passage_id": "309:0:921",
+        "grade": 2
+      },
+      {
+        "passage_id": "309:4825:5526",
+        "grade": 0
+      },
+      {
+        "passage_id": "6165282:5709:6424",
+        "grade": 1
+      }
+    ]
+  },
+  {
+    "id": "Q140",
+    "results_sha256": "826cea506ce44be83c718de14766ceedd4c394d36763153673fc91ba3b3e5799",
+    "review_method": "AI-assisted pilot; human verification pending",
+    "reviewer": "OpenAI assistant in project chat",
+    "faithfulness": 1,
+    "answer_correctness": 1,
+    "answer_relevance": 1,
+    "context_relevance": 1.0,
+    "rationale": "19th is a sufficient answer to a question asking which century, and the first excerpt explicitly supports it.",
+    "evidence_grades": [
+      {
+        "passage_id": "3973:0:1016",
+        "grade": 2
+      },
+      {
+        "passage_id": "3973:2337:3230",
+        "grade": 2
+      },
+      {
+        "passage_id": "9719835:2767:3732",
+        "grade": 1
+      }
+    ]
+  }
+]

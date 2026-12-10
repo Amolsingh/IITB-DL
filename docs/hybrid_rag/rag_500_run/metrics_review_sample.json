@@ -1,0 +1,482 @@
+[
+  {
+    "id": "Q007",
+    "question": "What is Australia's official name?",
+    "answer": "Australia",
+    "expected": [
+      "Commonwealth of Australia"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "4689264:4671:5724",
+        "title": "Australia",
+        "url": "https://en.wikipedia.org/wiki/Australia",
+        "text": "be known officially by that name.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "4689264:2934:3909",
+        "title": "Australia",
+        "url": "https://en.wikipedia.org/wiki/Australia",
+        "text": "The name Australia (pronounced  in Australian English) is derived from the Latin  (\"southern land\"), a name used for a hypothetical continent in the Southern Hemisphere since ancient times.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "7722108:26893:27984",
+        "title": "Matthew Flinders",
+        "url": "https://en.wikipedia.org/wiki/Matthew%20Flinders",
+        "text": "In 1824 the British Admiralty agreed that the continent should be known officially as Australia.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q008",
+    "question": "Which island state is named in Australia's geographical definition?",
+    "answer": "New South Wales",
+    "expected": [
+      "Tasmania"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "4689096:9608:10754",
+        "title": "States and territories of Australia",
+        "url": "https://en.wikipedia.org/wiki/States%20and%20territories%20of%20Australia",
+        "text": "Island, New Zealand, Norfolk Island, and Van Diemen's Land, in addition to the area currently referred to as the state of New South Wales.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "4689096:0:1275",
+        "title": "States and territories of Australia",
+        "url": "https://en.wikipedia.org/wiki/States%20and%20territories%20of%20Australia",
+        "text": "The Commonwealth of Australia constitutionally consists of six federated states (New South Wales, Queensland, South Australia, Tasmania (including Macquarie Island), Victoria, and Western Australia) and ten federal territories, out of which three are internal territories (the Australian Capital Territory, the Jervis Bay Territory, and the Northern Territory) on the Australian mainland and seven are external territories (Ashmore and Cartier Islands, the Australian Antarctic Territory, Christmas Island, the Cocos (Keeling) Islands, the Coral Sea Islands, Heard Island and McDonald Islands, and Norfolk Island",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "4689264:0:1060",
+        "title": "Australia",
+        "url": "https://en.wikipedia.org/wiki/Australia",
+        "text": "Australia, officially the Commonwealth of Australia, is a sovereign country comprising the mainland of the Australian continent, the island of Tasmania, and numerous smaller islands.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q009",
+    "question": "Which country is the largest by area in Oceania?",
+    "answer": "Australia",
+    "expected": [
+      "Australia"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "4689264:0:1060",
+        "title": "Australia",
+        "url": "https://en.wikipedia.org/wiki/Australia",
+        "text": "Australia is the largest country by area in Oceania and the world's sixth-largest country.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "11143803:0:1133",
+        "title": "Military history of Oceania",
+        "url": "https://en.wikipedia.org/wiki/Military%20history%20of%20Oceania",
+        "text": "The Australian Defence Force is by far the largest military force in Oceania.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "7483925:0:537",
+        "title": "List of Oceanian countries by population",
+        "url": "https://en.wikipedia.org/wiki/List%20of%20Oceanian%20countries%20by%20population",
+        "text": "This is a list of the populations of the sovereign states and dependent territories in the geopolitical region of Oceania, which includes Australasia, Melanesia, Micronesia and Polynesia.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q023",
+    "question": "Which president led the Union during the American Civil War?",
+    "answer": "Abraham Lincoln",
+    "expected": [
+      "Lincoln"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "4800105:952:2127",
+        "title": "Military leadership in the American Civil War",
+        "url": "https://en.wikipedia.org/wiki/Military%20leadership%20in%20the%20American%20Civil%20War",
+        "text": "President Abraham Lincoln was Commander-in-Chief of the Union armed forces throughout the conflict; after his April 14, 1865 assassination, Vice President Andrew Johnson became the nation's chief executive.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "10890860:906:2072",
+        "title": "Presidency of Abraham Lincoln",
+        "url": "https://en.wikipedia.org/wiki/Presidency%20of%20Abraham%20Lincoln",
+        "text": "As the Union faced several early defeats in the Eastern Theater of the American Civil War, Lincoln cycled through numerous military commanders during the war, finally settling on General Ulysses S.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "10890860:39093:40180",
+        "title": "Presidency of Abraham Lincoln",
+        "url": "https://en.wikipedia.org/wiki/Presidency%20of%20Abraham%20Lincoln",
+        "text": "Thomas, and William Tecumseh Sherman led the Union to another major victory at the Third Battle of Chattanooga in November, driving Confederate forces out of Tennessee.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q024",
+    "question": "In which year was Abraham Lincoln assassinated?",
+    "answer": "1865",
+    "expected": [
+      "1865"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "4924254:30270:31098",
+        "title": "Assassination of Abraham Lincoln",
+        "url": "https://en.wikipedia.org/wiki/Assassination%20of%20Abraham%20Lincoln",
+        "text": "in February 1869 by Johnson.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "4924254:902:1786",
+        "title": "Assassination of Abraham Lincoln",
+        "url": "https://en.wikipedia.org/wiki/Assassination%20of%20Abraham%20Lincoln",
+        "text": "In March 1864, Ulysses S.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "10890860:79998:80957",
+        "title": "Presidency of Abraham Lincoln",
+        "url": "https://en.wikipedia.org/wiki/Presidency%20of%20Abraham%20Lincoln",
+        "text": "on Good Friday, April 14, 1865, President Lincoln was assassinated while attending a performance of Our American Cousin at Ford's Theatre with his wife and two guests.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q027",
+    "question": "In which year was Albert Einstein born?",
+    "answer": "1879",
+    "expected": [
+      "1879"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "736:3511:4570",
+        "title": "Albert Einstein",
+        "url": "https://en.wikipedia.org/wiki/Albert%20Einstein",
+        "text": "Albert Einstein was born in Ulm, in the Kingdom of W\u00fcrttemberg in the German Empire, on 14 March 1879.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "736:9558:10426",
+        "title": "Albert Einstein",
+        "url": "https://en.wikipedia.org/wiki/Albert%20Einstein",
+        "text": "In May 1904, their son Hans Albert was born in Bern, Switzerland.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "4151146:0:1090",
+        "title": "Bernhard Caesar Einstein",
+        "url": "https://en.wikipedia.org/wiki/Bernhard%20Caesar%20Einstein",
+        "text": "He was born on 10 July 1930 in Dortmund, Germany, where Hans Albert was involved in a bridge building project.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q029",
+    "question": "In which city was Aristotle's Lyceum located?",
+    "answer": "Athens",
+    "expected": [
+      "Athens"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "13517898:17284:18184",
+        "title": "Classical Athens",
+        "url": "https://en.wikipedia.org/wiki/Classical%20Athens",
+        "text": "Lyceum, east of the city, a gymnasium sacred to Apollo Lyceus, where Aristotle taught.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "308:5076:6045",
+        "title": "Aristotle",
+        "url": "https://en.wikipedia.org/wiki/Aristotle",
+        "text": "By 335\u00a0BC, Aristotle had returned to Athens, establishing his own school there known as the Lyceum.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "308:0:893",
+        "title": "Aristotle",
+        "url": "https://en.wikipedia.org/wiki/Aristotle",
+        "text": "As the founder of the Peripatetic school of philosophy in the Lyceum in Athens, he began the wider Aristotelian tradition that followed, which set the groundwork for the development of modern science.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q036",
+    "question": "Which poet was Ada Lovelace's father?",
+    "answer": "Medora",
+    "expected": [
+      "Lord Byron"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "974:7917:8847",
+        "title": "Ada Lovelace",
+        "url": "https://en.wikipedia.org/wiki/Ada%20Lovelace",
+        "text": "In 1841, Lovelace and Medora Leigh (the daughter of Lord Byron's half-sister Augusta Leigh) were told by Ada's mother that Ada's father was also Medora's father.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "974:8728:9726",
+        "title": "Ada Lovelace",
+        "url": "https://en.wikipedia.org/wiki/Ada%20Lovelace",
+        "text": "Ada's father was also Medora's father.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "12815971:0:1044",
+        "title": "Ada Byron Milbanke, 14th Baroness Wentworth",
+        "url": "https://en.wikipedia.org/wiki/Ada%20Byron%20Milbanke%2C%2014th%20Baroness%20Wentworth",
+        "text": "Ada Byron Milbanke was the only acknowledge child of the Right Honourable Ralph Milbanke, Baron Wentworth and later Earl of Lovelace, the grandson of the poet Lord Byron, and his first wife Fannie Heriot.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q056",
+    "question": "Which branch of calculus concerns instantaneous rates of change?",
+    "answer": "the former",
+    "expected": [
+      "differential calculus"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "5176:0:1109",
+        "title": "Calculus",
+        "url": "https://en.wikipedia.org/wiki/Calculus",
+        "text": "It has two major branches, differential calculus and integral calculus; the former concerns instantaneous rates of change, and the slopes of curves, while the latter concerns accumulation of quantities, and areas under or between curves.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "9092737:0:1051",
+        "title": "Third derivative",
+        "url": "https://en.wikipedia.org/wiki/Third%20derivative",
+        "text": "In calculus, a branch of mathematics, the third derivative or third-order derivative is the rate at which the second derivative, or the rate of change of the rate of change, is changing.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "5176:27475:28452",
+        "title": "Calculus",
+        "url": "https://en.wikipedia.org/wiki/Calculus",
+        "text": "It allows one to go from (non-constant) rates of change to the total change or vice versa, and many times in studying a problem we know one and are trying to find the other.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q058",
+    "question": "Who formalized arithmetic with axioms in the nineteenth century?",
+    "answer": "Giuseppe Peano",
+    "expected": [
+      "Giuseppe Peano"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "3118:0:1072",
+        "title": "Arithmetic",
+        "url": "https://en.wikipedia.org/wiki/Arithmetic",
+        "text": "In the 19th century, Italian mathematician Giuseppe Peano formalized arithmetic with his Peano axioms, which are highly important to the field of mathematical logic today.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "928:24341:25472",
+        "title": "Axiom",
+        "url": "https://en.wikipedia.org/wiki/Axiom",
+        "text": "The idea that alternative mathematical systems might exist was very troubling to mathematicians of the 19th century and the developers of systems such as Boolean algebra made elaborate efforts to derive them from traditional arithmetic.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "4725226:0:856",
+        "title": "Frege's theorem",
+        "url": "https://en.wikipedia.org/wiki/Frege%27s%20theorem",
+        "text": "2, 1903), Frege attempted to derive all of the laws of arithmetic from axioms he asserted as logical (see logicism).",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q060",
+    "question": "Which two civilizations used elementary arithmetic operations around 2000 BC?",
+    "answer": "Egypt and Babylonians",
+    "expected": [
+      "Egyptians and Babylonians"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "3118:0:1072",
+        "title": "Arithmetic",
+        "url": "https://en.wikipedia.org/wiki/Arithmetic",
+        "text": "The earliest written records indicate the Egyptians and Babylonians used all the elementary arithmetic operations: addition, subtraction, multiplication, and division, as early as 2000\u00a0BC.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "3118:1773:2836",
+        "title": "Arithmetic",
+        "url": "https://en.wikipedia.org/wiki/Arithmetic",
+        "text": "The continuous historical development of modern arithmetic starts with the Hellenistic period of ancient Greece; it originated much later than the Babylonian and Egyptian examples.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "874:66608:67750",
+        "title": "Ancient Egypt",
+        "url": "https://en.wikipedia.org/wiki/Ancient%20Egypt",
+        "text": "Texts such as the Rhind Mathematical Papyrus and the Moscow Mathematical Papyrus show that the ancient Egyptians could perform the four basic mathematical operations\u2014addition, subtraction, multiplication, and division\u2014use fractions, calculate the areas of rectangles, triangles, and circles and compute the volumes of boxes, columns and pyramids.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q063",
+    "question": "Besides killing bacteria, what can antibiotics inhibit?",
+    "answer": "growth of bacteria",
+    "expected": [
+      "growth"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "9028799:11792:12729",
+        "title": "Bacteria",
+        "url": "https://en.wikipedia.org/wiki/Bacteria",
+        "text": "The cell wall is essential to the survival of many bacteria, and the antibiotic penicillin (produced by a fungus called Penicillium) is able to kill bacteria by inhibiting a step in the synthesis of peptidoglycan.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "1805:0:679",
+        "title": "Antibiotic",
+        "url": "https://en.wikipedia.org/wiki/Antibiotic",
+        "text": "They may either kill or inhibit the growth of bacteria.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "1805:14759:15640",
+        "title": "Antibiotic",
+        "url": "https://en.wikipedia.org/wiki/Antibiotic",
+        "text": "Those that target the bacterial cell wall (penicillins and cephalosporins) or the cell membrane (polymyxins), or interfere with essential bacterial enzymes (rifamycins, lipiarmycins, quinolones, and sulfonamides) have bactericidal activities, killing the bacteria.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q071",
+    "question": "Which medication is abbreviated ASA?",
+    "answer": "Aspirin",
+    "expected": [
+      "Aspirin"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "1525:0:906",
+        "title": "Aspirin",
+        "url": "https://en.wikipedia.org/wiki/Aspirin",
+        "text": "Aspirin, also known as acetylsalicylic acid (ASA), is a nonsteroidal anti-inflammatory drug (NSAID) used to reduce pain, fever, and/or inflammation, and as an antithrombotic.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "7393379:2827:3856",
+        "title": "Clinical data management system",
+        "url": "https://en.wikipedia.org/wiki/Clinical%20data%20management%20system",
+        "text": "As an example, ASA (acetylsalicylic acid) could be mapped to aspirin, a common notation.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "6305297:2234:3074",
+        "title": "Management of ulcerative colitis",
+        "url": "https://en.wikipedia.org/wiki/Management%20of%20ulcerative%20colitis",
+        "text": "5-ASA is related to the systemic non-steroidal anti-inflammatory drugs (NSAIDs), such as Aspirin and Ibuprofen.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q109",
+    "question": "Who composed An American in Paris?",
+    "answer": "George Gershwin",
+    "expected": [
+      "George Gershwin"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "309:0:921",
+        "title": "An American in Paris",
+        "url": "https://en.wikipedia.org/wiki/An%20American%20in%20Paris",
+        "text": "An American in Paris is a jazz-influenced symphonic poem (or tone poem) for orchestra by American composer George Gershwin first performed in 1928.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "309:4825:5526",
+        "title": "An American in Paris",
+        "url": "https://en.wikipedia.org/wiki/An%20American%20in%20Paris",
+        "text": "not think it belonged in a program with classical composers C\u00e9sar Franck, Richard Wagner, or Guillaume Lekeu on its premiere.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "6165282:5709:6424",
+        "title": "Jukebox musical",
+        "url": "https://en.wikipedia.org/wiki/Jukebox%20musical",
+        "text": "An American in Paris (1951), a fictionalized story based around George Gershwin's \"An American in Paris\" suite.",
+        "context_truncated": false
+      }
+    ]
+  },
+  {
+    "id": "Q140",
+    "question": "In which century were bicycles introduced in Europe?",
+    "answer": "19th",
+    "expected": [
+      "19th century"
+    ],
+    "abstained": false,
+    "evidence": [
+      {
+        "passage_id": "3973:0:1016",
+        "title": "Bicycle",
+        "url": "https://en.wikipedia.org/wiki/Bicycle",
+        "text": "Bicycles were introduced in the 19th century in Europe.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "3973:2337:3230",
+        "title": "Bicycle",
+        "url": "https://en.wikipedia.org/wiki/Bicycle",
+        "text": "Von Drais introduced it to the public in Mannheim in 1817 and in Paris in 1818.",
+        "context_truncated": false
+      },
+      {
+        "passage_id": "9719835:2767:3732",
+        "title": "History of cycling",
+        "url": "https://en.wikipedia.org/wiki/History%20of%20cycling",
+        "text": "With four key aspects (steering, safety, comfort and speed) improved over the penny-farthing, bicycles became very popular among elites and the middle classes in Europe and North America in the middle and late 1890s.",
+        "context_truncated": false
+      }
+    ]
+  }
+]
