@@ -4980,3 +4980,532 @@ trailer
 startxref
 2153410
 %%EOF
+488 0 obj
+<<
+/Length 5955
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.062745 .152941 .266667 rg
+BT 1 0 0 1 45 806.8898 Tm /F2+0 9 Tf 10.8 TL (IIT BOMBAY     /     DEEP LEARNING) Tj T* ET
+0 .419608 .403922 rg
+BT 1 0 0 1 449.4261 806.8898 Tm /F2+0 9 Tf 10.8 TL (CORPUS AND STORAGE) Tj T* ET
+1.5 w
+.913725 .72549 .372549 RG
+n 45 795.8898 m 550.2756 795.8898 l S
+.062745 .152941 .266667 rg
+BT 1 0 0 1 44 756.8898 Tm /F4+0 23.5 Tf 28.2 TL (Wikipedia ingestion and chunking) Tj T* ET
+.6 w
+.803922 .858824 .886275 RG
+n 45 63.88976 m 550.2756 63.88976 l S
+.282353 .376471 .470588 rg
+BT 1 0 0 1 45 46.88976 Tm /F5+0 8.7 Tf 10.44 TL (Wikimedia snapshot and source manifest [5, 10]. Notebook 04, BASE_CONFIG and sentence-aware splitting.) Tj T* ET
+0 .419608 .403922 rg
+BT 1 0 0 1 45 25.88976 Tm /F2+0 8.1 Tf 9.72 TL (OFFLINE WIKIPEDIA RAG) Tj T* ET
+.282353 .376471 .470588 rg
+BT 1 0 0 1 395.7288 25.88976 Tm /F3+0 8.6 Tf 10.32 TL (Presentation  /  Slides 3 and 5) Tj T* ET
+.062745 .152941 .266667 rg
+BT 1 0 0 1 538.6756 25.88976 Tm /F2+0 10 Tf 12 TL (11) Tj T* ET
+q
+1 0 0 1 45 700.0478 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 22.76094 Tm /F3+0 13.081 Tf 17.92097 TL (We indexed the first eight of 41 English Wikipedia shards, covering 1,250,310 articles) Tj T* (and 5,665,798 searchable passages.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 617.9701 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 54.01423 Tm  /F3+0 11.7935 Tf 16.45193 TL (Generating embeddings for these passages took about 5 days. Building the search indexes) Tj T* (took another 1 to 2 days. Processing more shards would have exceeded our available) Tj T* (computing time, so we limited retrieval to the first eight. The system cannot retrieve) Tj T* (evidence that appears only in the remaining 33 shards or after the November 2023 snapshot.) Tj T*  ET
+Q
+Q
+.098039 .317647 .396078 rg
+n 45 576.4136 505.2756 25.2865 re f*
+q
+1 0 0 1 52 582.5936 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.6265 Tm /F2+0 10.3 Tf 12.9265 TL (Corpus property) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 582.5936 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.6265 Tm /F2+0 10.3 Tf 12.9265 TL (Recorded value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 582.5936 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.6265 Tm /F2+0 10.3 Tf 12.9265 TL (Use in the pipeline) Tj T* ET
+Q
+Q
+.92549 .952941 .964706 rg
+n 45 550.8686 505.2756 25.54503 re f*
+q
+1 0 0 1 52 557.0486 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 2.67903 Tm /F2+0 10.506 Tf 13.18503 TL (Dataset) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 557.0486 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (20231101.en) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 557.0486 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (Wikimedia English Wikipedia snapshot) Tj T* ET
+Q
+Q
+.38 w
+.803922 .858824 .886275 RG
+n 45 550.8686 m 550.2756 550.8686 l S
+.976471 .984314 .988235 rg
+n 45 525.3235 505.2756 25.54503 re f*
+q
+1 0 0 1 52 531.5035 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 2.67903 Tm /F2+0 10.506 Tf 13.18503 TL (Parquet files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 531.5035 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (00000 to 00007) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 531.5035 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (About 2.48 GB before indexing) Tj T* ET
+Q
+Q
+.38 w
+.803922 .858824 .886275 RG
+n 45 525.3235 m 550.2756 525.3235 l S
+.92549 .952941 .964706 rg
+n 45 499.7785 505.2756 25.54503 re f*
+q
+1 0 0 1 52 505.9585 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 2.67903 Tm /F2+0 10.506 Tf 13.18503 TL (Articles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 505.9585 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (1,250,310) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 505.9585 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (Six shards of 156,289 and two of 156,288) Tj T* ET
+Q
+Q
+.38 w
+.803922 .858824 .886275 RG
+n 45 499.7785 m 550.2756 499.7785 l S
+.976471 .984314 .988235 rg
+n 45 474.2335 505.2756 25.54503 re f*
+q
+1 0 0 1 52 480.4135 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 2.67903 Tm /F2+0 10.506 Tf 13.18503 TL (Passages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 480.4135 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (5,665,798) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 480.4135 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (About 4.53 passages per indexed article) Tj T* ET
+Q
+Q
+.38 w
+.803922 .858824 .886275 RG
+n 45 474.2335 m 550.2756 474.2335 l S
+q
+1 0 0 1 45 436.3953 cm
+q
+0 .419608 .403922 rg
+BT 1 0 0 1 0 3.0282 Tm /F2+0 14.42 Tf 17.4482 TL (How the splitter preserves context) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 370.7695 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 37.5623 Tm .522369 Tw /F3+0 11.7935 Tf 16.45193 TL (The splitter aims to end a passage at a sentence boundary. It allows up to 220 body tokens and 28) Tj T* 0 Tw 1.494659 Tw (title tokens. Together they leave eight positions within the encoder\001s 256-token input limit. The) Tj T* 0 Tw (code checks the final tokenized text and shortens the body if necessary.) Tj T* ET
+Q
+Q
+q
+n 45 178.3098 505.2756 174.1297 re W* n
+q
+547.6315 0 0 308.0427 24.03598 126.5415 cm
+/FormXob.68cad628455b0b6817d6000ddbfaf98e Do
+Q
+Q
+q
+1 0 0 1 45 147.4774 cm
+q
+.282353 .376471 .470588 rg
+BT 1 0 0 1 0 16.0474 Tm /F5+0 9.785 Tf 12.9162 TL (Figure 2. The splitter carries 32 body tokens across a boundary, about 15% of a full 220-token body. The drawing illustrates the) Tj T* (rule. Actual boundaries vary with the source text.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 81.85159 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 37.5623 Tm 2.62096 Tw /F3+0 11.7935 Tf 16.45193 TL (Overlap can preserve a name or qualifier that would otherwise fall outside a passage. It also) Tj T* 0 Tw 1.16025 Tw (increases storage and creates similar candidates. The project used these settings throughout the) Tj T* 0 Tw (main run. It did not test whether another overlap or body length would work better.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+587 0 obj<<
+/Type /XRef
+/Size 588
+/Root 354 0 R
+/Filter /FlateDecode
+/Index [ 488 1 ]
+/W [ 1 4 1 ]
+/Prev 2153410
+/ID [ <9796128686bd1d9cca06c7622fdd3193> <9796128686bd1d9cca06c7622fdd3193> ]
+/Length 14
+>>
+stream
+xúcdP‰™a  ¶ ©
+endstream
+endobj
+startxref
+2171381
+%%EOF
+488 0 obj
+<<
+/Length 5968
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.062745 .152941 .266667 rg
+BT 1 0 0 1 45 806.8898 Tm /F2+0 9 Tf 10.8 TL (IIT BOMBAY     /     DEEP LEARNING) Tj T* ET
+0 .419608 .403922 rg
+BT 1 0 0 1 449.4261 806.8898 Tm /F2+0 9 Tf 10.8 TL (CORPUS AND STORAGE) Tj T* ET
+1.5 w
+.913725 .72549 .372549 RG
+n 45 795.8898 m 550.2756 795.8898 l S
+.062745 .152941 .266667 rg
+BT 1 0 0 1 44 756.8898 Tm /F4+0 23.5 Tf 28.2 TL (Wikipedia ingestion and chunking) Tj T* ET
+.6 w
+.803922 .858824 .886275 RG
+n 45 63.88976 m 550.2756 63.88976 l S
+.282353 .376471 .470588 rg
+BT 1 0 0 1 45 46.88976 Tm /F5+0 8.7 Tf 10.44 TL (Wikimedia snapshot and source manifest [5, 10]. Notebook 04, BASE_CONFIG and sentence-aware splitting.) Tj T* ET
+0 .419608 .403922 rg
+BT 1 0 0 1 45 25.88976 Tm /F2+0 8.1 Tf 9.72 TL (OFFLINE WIKIPEDIA RAG) Tj T* ET
+.282353 .376471 .470588 rg
+BT 1 0 0 1 395.7288 25.88976 Tm /F3+0 8.6 Tf 10.32 TL (Presentation  /  Slides 3, 4 and 6) Tj T* ET
+.062745 .152941 .266667 rg
+BT 1 0 0 1 538.6756 25.88976 Tm /F2+0 10 Tf 12 TL (11) Tj T* ET
+q
+1 0 0 1 45 700.0478 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 22.76094 Tm /F3+0 13.081 Tf 17.92097 TL (We indexed the first eight of 41 English Wikipedia shards, covering 1,250,310 articles) Tj T* (and 5,665,798 searchable passages.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 617.9701 cm
+q
+.098039 .184314 .262745 rg
+0 .419608 .403922 rg
+BT 1 0 0 1 0 64 Tm /F2+0 14 Tf (Computational challenges in building the index) Tj ET
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 42 Tm /F3+0 11.7935 Tf 16.45 TL (Generating embeddings took about 5 days. Building the search indexes took another) Tj T* (1 to 2 days. We limited retrieval to eight shards because of the computing time required.) Tj T* (The system cannot retrieve evidence found only in the remaining 33 shards.) Tj ET
+Q
+Q
+.098039 .317647 .396078 rg
+n 45 576.4136 505.2756 25.2865 re f*
+q
+1 0 0 1 52 582.5936 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.6265 Tm /F2+0 10.3 Tf 12.9265 TL (Corpus property) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 582.5936 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.6265 Tm /F2+0 10.3 Tf 12.9265 TL (Recorded value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 582.5936 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.6265 Tm /F2+0 10.3 Tf 12.9265 TL (Use in the pipeline) Tj T* ET
+Q
+Q
+.92549 .952941 .964706 rg
+n 45 550.8686 505.2756 25.54503 re f*
+q
+1 0 0 1 52 557.0486 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 2.67903 Tm /F2+0 10.506 Tf 13.18503 TL (Dataset) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 557.0486 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (20231101.en) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 557.0486 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (Wikimedia English Wikipedia snapshot) Tj T* ET
+Q
+Q
+.38 w
+.803922 .858824 .886275 RG
+n 45 550.8686 m 550.2756 550.8686 l S
+.976471 .984314 .988235 rg
+n 45 525.3235 505.2756 25.54503 re f*
+q
+1 0 0 1 52 531.5035 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 2.67903 Tm /F2+0 10.506 Tf 13.18503 TL (Parquet files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 531.5035 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (00000 to 00007) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 531.5035 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (About 2.48 GB before indexing) Tj T* ET
+Q
+Q
+.38 w
+.803922 .858824 .886275 RG
+n 45 525.3235 m 550.2756 525.3235 l S
+.92549 .952941 .964706 rg
+n 45 499.7785 505.2756 25.54503 re f*
+q
+1 0 0 1 52 505.9585 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 2.67903 Tm /F2+0 10.506 Tf 13.18503 TL (Articles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 505.9585 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (1,250,310) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 505.9585 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (Six shards of 156,289 and two of 156,288) Tj T* ET
+Q
+Q
+.38 w
+.803922 .858824 .886275 RG
+n 45 499.7785 m 550.2756 499.7785 l S
+.976471 .984314 .988235 rg
+n 45 474.2335 505.2756 25.54503 re f*
+q
+1 0 0 1 52 480.4135 cm
+q
+.062745 .152941 .266667 rg
+BT 1 0 0 1 0 2.67903 Tm /F2+0 10.506 Tf 13.18503 TL (Passages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 188.4244 480.4135 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (5,665,798) Tj T* ET
+Q
+Q
+q
+1 0 0 1 314.7433 480.4135 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 2.67903 Tm /F3+0 10.506 Tf 13.18503 TL (About 4.53 passages per indexed article) Tj T* ET
+Q
+Q
+.38 w
+.803922 .858824 .886275 RG
+n 45 474.2335 m 550.2756 474.2335 l S
+q
+1 0 0 1 45 436.3953 cm
+q
+0 .419608 .403922 rg
+BT 1 0 0 1 0 3.0282 Tm /F2+0 14.42 Tf 17.4482 TL (How the splitter preserves context) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 370.7695 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 37.5623 Tm .522369 Tw /F3+0 11.7935 Tf 16.45193 TL (The splitter aims to end a passage at a sentence boundary. It allows up to 220 body tokens and 28) Tj T* 0 Tw 1.494659 Tw (title tokens. Together they leave eight positions within the encoder\001s 256-token input limit. The) Tj T* 0 Tw (code checks the final tokenized text and shortens the body if necessary.) Tj T* ET
+Q
+Q
+q
+n 45 178.3098 505.2756 174.1297 re W* n
+q
+547.6315 0 0 308.0427 24.03598 126.5415 cm
+/FormXob.68cad628455b0b6817d6000ddbfaf98e Do
+Q
+Q
+q
+1 0 0 1 45 147.4774 cm
+q
+.282353 .376471 .470588 rg
+BT 1 0 0 1 0 16.0474 Tm /F5+0 9.785 Tf 12.9162 TL (Figure 2. The splitter carries 32 body tokens across a boundary, about 15% of a full 220-token body. The drawing illustrates the) Tj T* (rule. Actual boundaries vary with the source text.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45 81.85159 cm
+q
+.098039 .184314 .262745 rg
+BT 1 0 0 1 0 37.5623 Tm 2.62096 Tw /F3+0 11.7935 Tf 16.45193 TL (Overlap can preserve a name or qualifier that would otherwise fall outside a passage. It also) Tj T* 0 Tw 1.16025 Tw (increases storage and creates similar candidates. The project used these settings throughout the) Tj T* 0 Tw (main run. It did not test whether another overlap or body length would work better.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+587 0 obj<<
+/Type /XRef
+/Size 588
+/Root 354 0 R
+/Filter /FlateDecode
+/Index [ 488 1 ]
+/W [ 1 4 1 ]
+/Prev 2171381
+/ID [ <9796128686bd1d9cca06c7622fdd3193> <9796128686bd1d9cca06c7622fdd3193> ]
+/Length 14
+>>
+stream
+xúcdPTfd   ˚ G
+endstream
+endobj
+startxref
+2177671
+%%EOF
+478 0 obj
+<<
+/Length 2173
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.062745 .152941 .266667 rg
+n 0 0 595.2756 841.8898 re f*
+1 1 1 rg
+BT 1 0 0 1 45 773.8898 Tm /F2+0 18 Tf 21.6 TL (IIT BOMBAY) Tj T* ET
+.913725 .72549 .372549 rg
+BT 1 0 0 1 463.5406 773.8898 Tm /F2+0 11 Tf 13.2 TL (DECEMBER 2026) Tj T* ET
+.8 w
+.313725 .439216 .545098 RG
+n 45 753.8898 m 550.2756 753.8898 l S
+.847059 .898039 .933333 rg
+BT 1 0 0 1 45 715.8898 Tm /F3+0 14 Tf 16.8 TL (ePGD in AI and Data Science) Tj T* ET
+.913725 .72549 .372549 rg
+BT 1 0 0 1 45 628.8898 Tm /F2+0 11 Tf 13.2 TL (DEEP LEARNING     /     PROJECT REPORT) Tj T* ET
+1 1 1 rg
+BT 1 0 0 1 44 569.8898 Tm /F4+0 38 Tf 45.6 TL (Exploring) Tj T* ET
+1 1 1 rg
+BT 1 0 0 1 44 512.8898 Tm /F4+0 38 Tf 45.6 TL (Retrieval-Augmented) Tj T* ET
+.913725 .72549 .372549 rg
+BT 1 0 0 1 44 455.8898 Tm /F4+0 38 Tf 45.6 TL (Generation) Tj T* ET
+.894118 .933333 .960784 rg
+BT 1 0 0 1 45 400.8898 Tm /F3+0 18 Tf 21.6 TL (Offline question answering with hybrid Wikipedia search) Tj T* ET
+1.5 w
+.913725 .72549 .372549 RG
+n 45 299.8898 m 550.2756 299.8898 l S
+.913725 .72549 .372549 rg
+BT 1 0 0 1 45 263.8898 Tm /F2+0 10.5 Tf 12.6 TL (PROJECT TEAM) Tj T* ET
+1 1 1 rg
+BT 1 0 0 1 45 223.8898 Tm /F2+0 14 Tf 16.8 TL (Anirban Bhaduri \(x3anb452\)) Tj T* ET
+.866667 .913725 .945098 rg
+BT 1 0 0 1 402.1356 223.8898 Tm /F3+0 12 Tf 14.4 TL (Data ingestion and chunking) Tj T* ET
+1 1 1 rg
+BT 1 0 0 1 45 187.8898 Tm /F2+0 14 Tf 16.8 TL (Anubhav Anjan \(x3ana642\)) Tj T* ET
+.866667 .913725 .945098 rg
+BT 1 0 0 1 445.8516 187.8898 Tm /F3+0 12 Tf 14.4 TL (Retrieval and fusion) Tj T* ET
+1 1 1 rg
+BT 1 0 0 1 45 151.8898 Tm /F2+0 14 Tf 16.8 TL (Ashutosh Chittora \(x3asc361\)) Tj T* ET
+.866667 .913725 .945098 rg
+BT 1 0 0 1 415.2156 151.8898 Tm /F3+0 12 Tf 14.4 TL (Reranking and generation) Tj T* ET
+1 1 1 rg
+BT 1 0 0 1 45 115.8898 Tm /F2+0 14 Tf 16.8 TL (Amol Singh \(x3ams186\)) Tj T* ET
+.866667 .913725 .945098 rg
+BT 1 0 0 1 411.8796 115.8898 Tm /F3+0 12 Tf 14.4 TL (Integration and evaluation) Tj T* ET
+.8 w
+.313725 .439216 .545098 RG
+n 45 82.88976 m 550.2756 82.88976 l S
+.87451 .917647 .94902 rg
+BT 1 0 0 1 45 54.88976 Tm /F3+0 11 Tf 13.2 TL (Indian Institute of Technology Bombay) Tj T* ET
+ 
+
+endstream
+endobj
+587 0 obj
+null
+endobj
+588 0 obj<<
+/Type /XRef
+/Size 589
+/Root 354 0 R
+/Filter /FlateDecode
+/Index [ 478 1 587 1 ]
+/W [ 1 4 1 ]
+/Prev 2177671
+/ID [ <9796128686bd1d9cca06c7622fdd3193> <9796128686bd1d9cca06c7622fdd3193> ]
+/Length 20
+>>
+stream
+xúcdP¥ûÃ¿»†Ë‚∆  	Ôù
+endstream
+endobj
+startxref
+2180188
+%%EOF
